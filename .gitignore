@@ -1,0 +1,39 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Operating system and editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.tmp
+
+# Codex/local logs
+.codex-log/
+*.log
+
+# Godot generated data
+.godot/
+*.godot.import
+
+# Unity generated data (harmless until/if Unity is chosen)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Exported packages and archives
+*.exe
+*.pck
+*.zip
+*.7z
